@@ -14,6 +14,7 @@ this file is the working brief.
 | `index.html` | Home page |
 | `about_me.html` | About page |
 | `case_study_*.html` | One file per case study |
+| `project_*.html` | Same layout, for personal projects (caption reads "Personal project") |
 | `case_template.html` | Blank starting point for a **new** case study |
 | `styles.css` | All styling lives here (shared across every page) |
 | `images/` | Photos, screenshots, SVG icons |

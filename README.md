@@ -18,6 +18,7 @@ My personal portfolio website — plain HTML, CSS, and images (no build tools, n
 | `index.html` | Home page |
 | `about_me.html` | About page |
 | `case_study_*.html` | Individual case study pages |
+| `project_*.html` | Personal project pages — same layout, different label |
 | `case_template.html` | Blank template for a new case study |
 | `styles.css` | All styling |
 | `images/` | Photos, screenshots, and SVG icons |
