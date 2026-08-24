@@ -26,7 +26,7 @@ My personal portfolio website — plain HTML, CSS, and images (no build tools, n
 | `DoNotPush/` | My local drafts and working files — never goes to GitHub |
 | `.claude/` | Local preview settings — never goes to GitHub |
 
-### Seeing it before it goes live
+## Seeing it before it goes live
 
 Because the pages load their stylesheet separately, opening a file straight from Finder
 shows it unstyled. To view it properly, run this from inside the folder and then open
