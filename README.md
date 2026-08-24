@@ -26,26 +26,6 @@ My personal portfolio website — plain HTML, CSS, and images (no build tools, n
 | `DoNotPush/` | My local drafts and working files — never goes to GitHub |
 | `.claude/` | Local preview settings — never goes to GitHub |
 
-## Adding a new case study
-
-Two files to touch, plus the images:
-
-1. **Copy `case_template.html`** to `case_study_YourTitle.html` and write the page into it.
-   Sections use `<h3 class="highlight pt-5">` — keep those headings **short, about 32
-   characters**, or the pale blue band behind them cuts through the second line.
-2. **Add a summary card to `index.html`** — copy an existing one and swap the content.
-   It's the short version: challenge, my role, one image, results, a highlight line, and
-   the link to the full page.
-3. **Drop the images into `images/`.** Keep screenshots as **PNG** (they're sharper and
-   usually smaller than JPG for interface shots). If an image is taller than it is wide,
-   add `img-portrait` to its `class` so it doesn't take over the page:
-
-   ```html
-   <img src="images/MyShot.png" class="border img-fluid img-portrait" alt="...">
-   ```
-
-Always write an `alt="..."` describing the picture — it's what screen readers read out.
-
 ### Seeing it before it goes live
 
 Because the pages load their stylesheet separately, opening a file straight from Finder
@@ -69,8 +49,7 @@ git commit -m "Describe what I changed"
 git push
 ```
 
-That's it. Pushing to GitHub automatically triggers Azure to redeploy — usually live within about a
-minute. **No more `swa deploy` command needed.**
+That's it. Pushing to GitHub automatically triggers Azure to redeploy — usually live within about a minute.
 
 - `git add -A` = "include all my changes"
 - `git commit -m "..."` = "save a labelled snapshot" (write a short note so future-me remembers what changed)
@@ -83,12 +62,8 @@ minute. **No more `swa deploy` command needed.**
 
 ## Good to know
 
-- **Commit identity** for this repo is set locally to my personal name/email — separate from my work
-  git identity, which is untouched.
 - **The deployment token** lives safely in GitHub as a repository secret named
-  `AZURE_STATIC_WEB_APPS_API_TOKEN` (under Settings → Secrets and variables → Actions). The auto-deploy
+  `AZURE_STATIC_WEB_APPS_API_TOKEN` (under Settings → Secrets and variables → Actions). The auto-deploy 
   uses it automatically. Keep it secret — it's like a password for the site.
 - **Manual deploy (fallback only):** the old way still works if ever needed —
   `swa deploy --deployment-token=<token> --env=production ./nettisivut`
-- **Undo / history:** because everything is in git, I can always look back at or restore an earlier
-  version. Nothing is ever truly lost once it's committed.
