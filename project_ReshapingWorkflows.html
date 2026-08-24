@@ -177,7 +177,7 @@
               Version control &amp; handoff
             </h3>
             <p class="tp">
-              Version history matters a lot for coded products, especially when vibe-coding, since AI can break already finished elements and you need to revert. I used GitHub, driven 
+              Version history matters a lot for coded products, especially when vibe-coding, since AI can break already finished elements and you need to revert. I have used GitLab at work and know the basics of version control in a development environment. This time I chose GitHub, driven 
               through Claude Code, to give the prototype a real home: a versioned, public repository with a live, auto-deploying address, and a proper version-control workflow instead of 
               saving files over the top of each other.
             </p>
@@ -191,7 +191,7 @@
               The M&ouml;kin vedet repository on GitHub: the commit history, and the project guide file that gives anyone picking up the repo its context.
             </div><br>
             <p>
-              Knowing Git&rsquo;s principles from GitLab meant I wasn&rsquo;t learning version control and a new tool at the same time, so I could prompt deliberately: a branch here, a pull 
+              Knowing Git&rsquo;s principles meant I wasn&rsquo;t learning version control and a new tool at the same time, so I could prompt deliberately: a branch here, a pull 
               request there. Claude Code handled the mechanics quickly and correctly. My job was the judgement calls, like how to structure the repo and what belonged in a public repo at all. 
               That last one mattered more than I expected. Partway through I renamed the project, because the original name gave away where our cabin is. Scrubbing it from the current files was 
               easy. Realising it still lingers in the commit history was the real lesson: on a public repo, everything you commit stays part of the record, not just the latest version.
@@ -206,8 +206,9 @@
             </h3>
             <p class="tp">
               With the app working in both themes, I wanted to check it was genuinely usable, not just by me. I asked Claude Code to audit it against WCAG 2.1 AA across both themes and fix 
-              whatever it found. Rather than driving Lighthouse by hand, it ran axe-core (the same accessibility engine Lighthouse uses) directly against the running page, testing each theme 
-              and view systematically.
+              whatever it found. Rather than driving Chrome&rsquo;s Lighthouse by hand, it ran axe-core (the same accessibility engine Lighthouse uses) directly against the running page, testing each theme 
+              and view systematically. This audit would not guarantee that all the accessibility issues are solved, but axe-core is a good tool for 
+              fixing code-based shortcomings.
             </p>
             <p class="pb-4">
               It came back with a concrete list of problems and a fix for each: one critical issue, photo thumbnails that were buttons with no accessible name, plus colour-contrast failures, 
@@ -249,6 +250,10 @@
               could become another&rsquo;s input.
             </p>
             <p>
+              <span class="text-highlight">One of the most important tests succeeded: the round trip from Figma to code and back to Figma.</span> That disconnect has long been one of the 
+              core problems in product development, and I&rsquo;m glad AI can now help close it, even if the result isn&rsquo;t perfect yet.
+            </p>
+            <p>
               My own skills didn&rsquo;t become redundant. They became judgement. Being fluent in CSS and HTML meant I could step in where Claude Code was slow. Knowing Git&rsquo;s principles meant I 
               could prompt deliberately instead of accepting whatever came out. A tool could measure a problem, but it couldn&rsquo;t make the call: which MVP features to cut, when a change deserved its 
               own branch, what belongs in a public repo, or how to keep a &ldquo;faded&rdquo; look while still passing a contrast threshold. Those decisions stayed mine.
@@ -258,7 +263,7 @@
               small visual fixes, and it sometimes jumps straight to work from the slightest suggestion, even when I only wanted options.
             </p>
             <p>
-              The app isn&rsquo;t finished. Next is usability testing with real users, then iterating on what they find. But as an experiment in working with AI, it already did what I set out to do: it 
+              The app isn&rsquo;t finished. Next is usability testing with real users (a sample size of one extended family, which might not hold up statistically), then iterating on what they find. But as an experiment in working with AI, it already did what I set out to do: it 
               showed me how far one designer can reach across the whole product process, and where my own hands and judgement still make the difference.
             </p>
             <p>
