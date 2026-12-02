@@ -13,6 +13,7 @@ this file is the working brief.
 |---|---|
 | `index.html` | Home page |
 | `about_me.html` | About page |
+| `other_work.html` | "Other work" page: non-UX work (GIS/spatial-data projects, 2D/3D). `index.html` ("Work") keeps the UX case studies, Reshaping Workflows and Easy Riding |
 | `case_study_*.html` | One file per case study |
 | `project_*.html` | Same layout, for personal projects (caption reads "Personal project") |
 | `case_template.html` | Blank starting point for a **new** case study |
