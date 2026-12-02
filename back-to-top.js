@@ -9,6 +9,15 @@
   btn.innerHTML = ARROW + '<span>Back to top</span>';
   document.body.appendChild(btn);
 
+  // Text width can be fractional (e.g. 101.3px), which would put the pill's left
+  // edge between pixels. Round the width up to a whole pixel once the font is in.
+  function snapWidth() {
+    btn.style.width = '';
+    btn.style.width = Math.ceil(btn.getBoundingClientRect().width) + 'px';
+  }
+  snapWidth();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(snapWidth);
+
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   var lastY = window.scrollY;
   var ticking = false;

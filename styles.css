@@ -290,23 +290,25 @@ footer {
 .linkedin {
     color:#005B76;
 }
-/* Back to top pill (created by back-to-top.js). Visible only while scrolling up. */
+/* Back to top pill (created by back-to-top.js). Visible only while scrolling up.
+   All sizes are whole pixels; the script also rounds the pill's width up to a whole pixel. */
 button.back-to-top {
     position: fixed;
-    right: max(1.5rem, env(safe-area-inset-right, 0px));
-    bottom: max(1.5rem, env(safe-area-inset-bottom, 0px));
+    right: max(24px, env(safe-area-inset-right, 0px));
+    bottom: max(24px, env(safe-area-inset-bottom, 0px));
     z-index: 1030;
     display: flex;
     align-items: center;
-    gap: 0.4rem;
+    gap: 6px;
     height: 44px;
-    padding: 0 1.1rem 0 0.9rem;
+    padding: 0 18px 0 14px;
     border: 2px solid #005B76;
     border-radius: 22px;
     background-color: #fff;
     color: #005B76;
     font-family: 'Manrope', sans-serif;
-    font-size: 0.95rem;
+    font-size: 15px;            /* fixed px: not affected by the page's responsive type */
+    line-height: 20px;
     font-weight: 600;
     white-space: nowrap;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
