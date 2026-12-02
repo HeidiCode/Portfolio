@@ -307,7 +307,7 @@ button.back-to-top {
     background-color: #fff;
     color: #005B76;
     font-family: 'Manrope', sans-serif;
-    font-size: 15px;            /* fixed px: not affected by the page's responsive type */
+    font-size: 16px;            /* fixed px: not affected by the page's responsive type */
     line-height: 20px;
     font-weight: 600;
     white-space: nowrap;
