@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Below the Flood Line - Heidi Manninen</title>
+    <!-- Link to the external CSS file -->
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@100..900&family=Playfair-display:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  </head>
+  <body>
+
+    <nav class="navbar fixed-top navbar-expand-sm">
+      <div class="container">
+        <div class="col-sm-4">
+          <a class="navbar-brand" href="index.html">Heidi Manninen</a>
+        </div>
+        <div class="col-sm-8">
+          <ul class="navbar-nav flex-row">
+            <li class="nav-item">
+              <a class="nav-link" aria-current="page" href="index.html">UX/UI Design</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="data_visuals.html">Data &amp; Visuals</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about_me.html">About me</a>
+            </li>
+          </ul>
+        </div> 
+      </div>
+    </nav>
+
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-2 back-link-area">
+                <a class="back-link" href="data_visuals.html">
+                    <img src="images/back-arrow.svg" class="img-fluid py-4" alt="Back to Data &amp; Visuals">
+                    Back
+                </a>
+            </div>
+            <div class="case-study-background col-lg-10">
+            </div>
+        </div>
+    </div>
+
+    <main class="container my-5">
+      <section id="case-study" class="">
+        <div class="row pb-5">
+          <div class="col-md-4 pb-4">
+            <div class="caption">Personal project</div>
+            <h2>Below the Flood Line</h2>
+            <br>
+            <p class="hashs">
+              #GIS<br>
+              #QGIS<br>
+              #OpenData
+            </p>
+          </div>
+          <div class="col-md-8">
+            <p>
+              I wanted to see how climate-driven sea level rise will affect Helsinki. Here the picture is less obvious than it sounds: the land is still rising after the 
+              last Ice Age, and the Gulf of Finland sits at the far end of the Baltic, behind the Danish straits. So I built a map that shows which buildings in central 
+              Helsinki fall below the flood level in three scenarios, from today to the year 2100.
+            </p>
+            <p>
+              I kept the work simple and reasonable on purpose. Very low-probability floods are left out, and the timeline stays within the lifetime of the people living 
+              today: from now to 2100.
+            </p>
+            <h4>
+              Team
+            </h4>
+            <p>
+              Solo project for the course Spatial Data and Digitalisation (Paikkatietoaineistot ja digitalisaatio). The topic and its execution were my own.
+            </p>
+            <h4>
+              My contribution
+            </h4>
+            <p>
+              Research, spatial analysis in QGIS, cartography and the final presentation.
+            </p>
+
+            <h3 class="highlight pt-5">
+              Sea level turns to rise
+            </h3>
+            <p class="tp pb-4">
+              For as long as sea level has been measured in Helsinki, since 1904, it has been falling, because the land has risen faster (3.69 mm a year) than the sea 
+              (1.32 mm a year). That is why the 2100 figures don&rsquo;t look dramatic at first glance. But the fall has now slowed, and it is turning into a rise.
+            </p>
+            <a href="https://heidimanninen.net/images/GIS-SeaLevel-Helsinki.png" target="_blank"><img src="images/GIS-SeaLevel-Helsinki.png" class="border img-fluid" alt="Graph of mean sea level in Helsinki: observed yearly averages falling from about 40 cm in 1904 to about 20 cm today, and projections rising again towards 2100"></a>
+            <div class="image-caption">
+              Observed yearly means (dots) and the RCP4.5 projection for Helsinki (cm, N2000). The solid line is the median; the dashed lines show the 17&ndash;83&nbsp;%, 
+              5&ndash;95&nbsp;% and 1&ndash;99&nbsp;% ranges. Pellikka et al. 2023, Nat. Hazards Earth Syst. Sci. 23, 1613&ndash;1630, figure 8 (CC BY 4.0).
+            </div><br>
+            <p>
+              The graph uses the intermediate emissions scenario, RCP4.5, which best matches current climate action. In it the planet warms by about 2.7&nbsp;&deg;C, and 
+              by 2100 the mean sea level in Helsinki returns to roughly where it was in the early 1900s, around 45&nbsp;cm. Every flood rises by that much compared with today.
+            </p>
+
+            <h3 class="highlight pt-5">
+              Flood level = sea + surge
+            </h3>
+            <p class="tp">
+              In this project, flood level means the mean sea level plus a storm surge on top of it. The map compares three flood levels (N2000 height system):
+            </p>
+            <ul>
+              <li><strong>Now: 1.81&nbsp;m.</strong> Today&rsquo;s sea level (0.20&nbsp;m) and a flood that occurs on average once in 50 years (1.61&nbsp;m). Just above the highest flood ever measured in Helsinki, 1.70&nbsp;m in 2005.</li>
+              <li><strong>2100, intermediate: 2.06&nbsp;m.</strong> The median sea level for 2100 under RCP4.5 (0.45&nbsp;m) and the same 1-in-50-year flood.</li>
+              <li><strong>2100, high: 2.81&nbsp;m.</strong> A rarer case under RCP8.5, where warming passes 4&nbsp;&deg;C: a higher sea level (1.08&nbsp;m) and a 1-in-100-year flood (1.73&nbsp;m).</li>
+            </ul>
+
+            <h3 class="highlight pt-5">
+              Three scenarios, three maps
+            </h3>
+            <p class="tp pb-4">
+              Each map shows today&rsquo;s sea, the extra sea area by 2100, the flood on top of it, and the buildings that fall below the flood level, in red. The dark grey sea is today&rsquo;s sea level, kept
+              in every map as a fixed reference, so the change between scenarios is easy to compare.
+            </p>
+            <a href="https://heidimanninen.net/images/GIS-Flood-Now.jpg" target="_blank"><img src="images/GIS-Flood-Now.jpg" class="border img-fluid" alt="Map of central Helsinki with today's sea level and a 1-in-50-year flood; a small number of buildings near the shore fall below the flood level"></a>
+            <div class="image-caption">
+              Now: today&rsquo;s sea level and a 1-in-50-year flood.
+            </div><br>
+            <a href="https://heidimanninen.net/images/GIS-Flood-2100-Mid.jpg" target="_blank"><img src="images/GIS-Flood-2100-Mid.jpg" class="border img-fluid" alt="Map of central Helsinki in 2100 under the intermediate scenario; slightly more buildings fall below the flood level than today"></a>
+            <div class="image-caption">
+              2100, intermediate (RCP4.5, median) with a 1-in-50-year flood.
+            </div><br>
+            <a href="https://heidimanninen.net/images/GIS-Flood-2100-High.jpg" target="_blank"><img src="images/GIS-Flood-2100-High.jpg" class="border img-fluid" alt="Map of central Helsinki in 2100 under the high scenario; many buildings in Kruununhaka, Katajanokka, Jätkäsaari, Hernesaari and along the shores fall below the flood level"></a>
+            <div class="image-caption">
+              2100, high (RCP8.5, 83rd percentile) with a 1-in-100-year flood.
+            </div><br>
+
+            <h3 class="highlight pt-5">
+              How the map was made
+            </h3>
+            <p class="tp">
+              The whole map was built in QGIS from the City of Helsinki&rsquo;s open data, and the same chain was run for all three scenarios:
+            </p>
+            <ol>
+              <li><strong>Elevation model.</strong> Helsinki&rsquo;s elevation model in the N2000 height system. I downsampled the original 1&nbsp;m resolution to 2&nbsp;m, because 1&nbsp;m was too heavy for my laptop.</li>
+              <li><strong>Water rasters.</strong> With the Raster Calculator I cut each scenario&rsquo;s sea level and flood level out of the elevation model, classifying every cell as sea, flood or dry, and gave each class its own colour.</li>
+              <li><strong>Zonal statistics.</strong> Every building footprint was checked against the water raster. If even one point of the footprint is below the flood level, the building is flagged as being in the flood area.</li>
+              <li><strong>Building layers.</strong> The flagged buildings were separated into their own layer for each scenario and coloured red, so the map shows at a glance which buildings fall below the flood level.</li>
+            </ol>
+            <a href="https://heidimanninen.net/images/GIS-Flood-Detail.jpg" target="_blank"><img src="images/GIS-Flood-Detail.jpg" class="border img-fluid" alt="Close-up of Lauttasaari and central Helsinki in the high 2100 scenario, showing sea, flood areas and red buildings below the flood level"></a>
+            <div class="image-caption">
+              The map classes up close: Lauttasaari and the city centre in the high 2100 scenario.
+            </div><br>
+
+            <h3 class="highlight pt-5">
+              Already built below the line
+            </h3>
+            <p class="tp">
+              In 2014 the City of Helsinki recommended that nothing should be built lower than 2.80&nbsp;m above sea level. It was calculated differently, from older scenarios, 
+              so the numbers aren&rsquo;t directly comparable with mine. Still, the highest flood level on my map, 2.81&nbsp;m, lands almost exactly on that line.
+            </p>
+            <p>
+              <span class="text-highlight">The high scenario shows the area where Helsinki itself says we shouldn&rsquo;t build, and a lot has already been built there.</span> 
+              Those buildings can&rsquo;t move, so they will need to be protected in one way or another.
+            </p>
+
+            <h3 class="highlight pt-5">
+              What the map can&rsquo;t tell
+            </h3>
+            <p class="tp">
+              The maps are indicative estimates, not forecasts. The method has clear limits:
+            </p>
+            <ul>
+              <li><strong>A bathtub model.</strong> Water simply fills everything below the flood level. Waves, flood defences and sewers are not included.</li>
+              <li><strong>Ground level isn&rsquo;t the plinth.</strong> A building on flooded ground doesn&rsquo;t necessarily get wet inside.</li>
+              <li><strong>Inland hollows are included.</strong> Some low spots inland fall below the flood level, but the water may not be able to reach them. I couldn&rsquo;t be sure whether 
+                it would get there along waterways, so I didn&rsquo;t remove them. For the same reason I don&rsquo;t present building counts.</li>
+            </ul>
+            <p>
+              Data: elevation model (2&nbsp;m) and buildings &copy; City of Helsinki, open data (CC BY 4.0). Heights in N2000, coordinate system EPSG:3879.
+            </p>
+            <p>
+                <a class="back-link" href="data_visuals.html">
+                    <img src="images/back-arrow.svg" class="img-fluid py-4" alt="Arrow pointing left">
+                    Back to Data &amp; Visuals
+                </a>
+            </p>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="container-fluid">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                </div>
+                <div class="col-md-8">
+                  <p><a href="https://www.linkedin.com/in/heidi-manninen-b1277a5/" target="_blank"><img src="images/linkedin.svg" class="linkedin" style="height:24px;" /></a></p>
+                  <p><a href="mailto:heidi.manninen@proton.me">Contact me</a></p>
+                  <p>&copy; 2025 Heidi Manninen</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.min.js"></script>
+  </body>
+
+</html>
