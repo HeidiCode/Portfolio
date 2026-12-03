@@ -68,9 +68,6 @@ pre-refactor source is archived at `DoNotPush/mokin_vedet.html`.
 
 ## Working notes / gotchas
 
-- **Commit identity** for this repo is set locally to the personal name/email
-  (`Heidi Manninen` / `heidi.manninen@proton.me`), separate from any work git
-  identity — plain `git commit` uses the right one.
 - This repo lives in **iCloud Drive**. Renaming/moving a synced folder can
   briefly revoke the terminal's file access ("Operation not permitted") until
   iCloud settles or the terminal app is restarted — not data loss.
